@@ -229,19 +229,13 @@ return amountBOut - amountB;
 
 ## 👤 Author
 
-**Aline** - Master 2 Fintech, ESILV
+**Aline SPANO** - Master 2 Fintech, ESILV
 - Specialization: Blockchain Programming
 - Course: CM02 - MEV Concepts & Strategies
 
 ## 📄 License
 
 This project is developed for educational purposes at ESILV.
-
-## 🙏 Acknowledgments
-
-- Professor: Henri LIEUTAUD / Nathan HERVIER
-- Course: Blockchain Programming - ESILV
-- Year: Master 2 Fintech 2024-2025
 
 ---
 
