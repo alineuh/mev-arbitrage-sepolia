@@ -1,8 +1,8 @@
-# 🤖 MEV Arbitrage Bot - Blockchain Programming Project
+# MEV Arbitrage Bot - Blockchain Programming Project
 
 MEV (Maximal Extractable Value) arbitrage bot developed as part of the Blockchain Programming course at ESILV.
 
-## 📋 Project Description
+## Project Description
 
 This project implements a complete MEV arbitrage system on Ethereum Sepolia testnet, demonstrating the fundamental concepts of maximal extractable value in blockchains.
 
@@ -12,7 +12,7 @@ This project implements a complete MEV arbitrage system on Ethereum Sepolia test
 - Deploy and test on a public testnet (Sepolia)
 - Demonstrate price discrepancy exploitation between pools
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────┐
@@ -44,7 +44,7 @@ This project implements a complete MEV arbitrage system on Ethereum Sepolia test
 - Loss protection (reverts if not profitable)
 - Pre-execution simulation
 
-## 📊 Sepolia Testnet Results
+## Sepolia Testnet Results
 
 ### Deployment
 
@@ -72,7 +72,7 @@ This project implements a complete MEV arbitrage system on Ethereum Sepolia test
 ```
 Transaction: 0x0ee55d2675e7a84563e1c4c8530d09932daebe5a8117df924fb1a06756cd4c18
 
-📊 Results:
+Results:
 - Amount invested: 100 USDC
 - Profit realized: 2 USDC
 - ROI: 2%
@@ -82,7 +82,7 @@ Transaction: 0x0ee55d2675e7a84563e1c4c8530d09932daebe5a8117df924fb1a06756cd4c18
 
 [View transaction](https://sepolia.etherscan.io/tx/0x0ee55d2675e7a84563e1c4c8530d09932daebe5a8117df924fb1a06756cd4c18)
 
-## 🛠️ Installation and Usage
+## Installation and Usage
 
 ### Prerequisites
 
@@ -151,7 +151,7 @@ forge script script/ExecuteArbitrage.s.sol \
   --private-key $PRIVATE_KEY
 ```
 
-## 📚 MEV Concepts Demonstrated
+## MEV Concepts Demonstrated
 
 ### 1. Frontrunning
 The bot detects arbitrage opportunities by analyzing pool prices before any other actor.
@@ -168,7 +168,7 @@ The entire arbitrage happens in a single transaction:
 ### 4. Price Impact
 Arbitrage naturally reduces the price gap between pools (from 5% to 0.94%).
 
-## 🔍 Code Analysis
+## Code Analysis
 
 ### SimpleDEX - AMM Formula
 
@@ -197,7 +197,7 @@ return amountBOut - amountB;
 | Execution time | ~15 seconds |
 | Spread reduction | 80% (5% → 0.94%) |
 
-## 🎓 Key Learnings
+## Key Learnings
 
 1. **MEV Understanding**: Value extraction through transaction order manipulation
 2. **Solidity Smart Contracts**: Development of complex contracts with multiple interactions
@@ -205,7 +205,7 @@ return amountBOut - amountB;
 4. **Foundry**: Using modern Ethereum development tools
 5. **Testnet Deployment**: Deployment and testing on public infrastructure
 
-## ⚠️ Limitations and Future Improvements
+## Limitations and Future Improvements
 
 ### Current Limitations
 - Manually controlled pools (no real Uniswap V2/V3 integration)
@@ -220,23 +220,23 @@ return amountBOut - amountB;
 - [ ] Gas optimization
 - [ ] Web interface for visualization
 
-## 📖 Resources
+## Resources
 
 - [Flashbots Documentation](https://docs.flashbots.net/)
 - [MEV Explained](https://ethereum.org/en/developers/docs/mev/)
 - [Uniswap V2 Whitepaper](https://uniswap.org/whitepaper.pdf)
 - [Foundry Book](https://book.getfoundry.sh/)
 
-## 👤 Author
+## Author
 
 **Aline SPANO** - Master 2 Fintech, ESILV
 - Specialization: Blockchain Programming
 - Course: CM02 - MEV Concepts & Strategies
 
-## 📄 License
+## License
 
 This project is developed for educational purposes at ESILV.
 
 ---
 
-**⚠️ Note**: This project is developed for educational purposes on testnet. Never use real private keys or funds on mainnet without appropriate security measures.
+** Note**: This project is developed for educational purposes on testnet. Never use real private keys or funds on mainnet without appropriate security measures.
